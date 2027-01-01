@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# Playwright reports
+test-results/
+playwright-report/
+report.html
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Credentials and secrets
+UserCredentials.json
+.env
